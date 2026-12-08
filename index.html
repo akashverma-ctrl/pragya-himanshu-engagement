@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#063b31">
+  <meta name="description" content="Celebrate the engagement ceremony of Dr. Pragya and Dr. Himanshu on 27 January 2027.">
+  <title>Dr. Pragya & Dr. Himanshu — Engagement Celebration</title>
+  <style>
+    :root {
+      --green: #063b31;
+      --green-deep: #032a23;
+      --gold: #e6bd58;
+      --gold-light: #f8e7ae;
+      --cream: #fff8e9;
+      --ink: #18352e;
+      --muted: #d8e3dc;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--cream); font-family: var(--sans);
+      background:
+        radial-gradient(ellipse at 15% 5%, rgba(230,189,88,.13), transparent 32rem),
+        radial-gradient(ellipse at 90% 60%, rgba(230,189,88,.09), transparent 30rem),
+        var(--green-deep);
+    }
+    a { color: inherit; }
+    .page-shell { max-width: 1180px; margin: auto; padding: 0 22px; }
+    .topbar {
+      display:flex; justify-content:space-between; align-items:center; gap:18px;
+      padding: 22px 0; border-bottom: 1px solid rgba(230,189,88,.35);
+    }
+    .brand { color:var(--gold-light); font-family:var(--serif); letter-spacing:.08em; font-size:.9rem; }
+    .nav { display:flex; gap:20px; flex-wrap:wrap; }
+    .nav a { text-decoration:none; color:#e8eee9; font-size:.9rem; opacity:.9; }
+    .nav a:hover { color:var(--gold); }
+    .hero { text-align:center; padding:78px 0 62px; }
+    .eyebrow {
+      color:var(--gold); text-transform:uppercase; letter-spacing:.25em;
+      font-size:.76rem; font-weight:700;
+    }
+    h1 {
+      margin:16px 0 8px; font: clamp(2.7rem, 7vw, 5.8rem)/1.02 var(--serif);
+      color:var(--gold-light); font-weight:500;
+      text-shadow:0 5px 28px rgba(0,0,0,.25);
+    }
+    .amp { color:var(--gold); font-style:italic; }
+    .subtitle { font:italic clamp(1.1rem, 2.6vw, 1.55rem) var(--serif); color:#f6e7bd; }
+    .ornament { color:var(--gold); letter-spacing:.5em; margin:25px 0; }
+    .intro { max-width:650px; margin:0 auto; color:#e3ece6; line-height:1.8; }
+    .actions { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .button {
+      display:inline-flex; align-items:center; justify-content:center; gap:9px;
+      padding:13px 21px; border-radius:999px; text-decoration:none; font-weight:700;
+      border:1px solid var(--gold); transition:.2s ease;
+    }
+    .button.primary { color:#17372e; background:linear-gradient(135deg,var(--gold-light),var(--gold)); }
+    .button.secondary { color:var(--gold-light); background:transparent; }
+    .button:hover { transform:translateY(-2px); box-shadow:0 9px 24px #0003; }
+    .section { padding:55px 0; }
+    .section-heading { text-align:center; margin-bottom:30px; }
+    .section-heading h2 { color:var(--gold-light); font:500 clamp(2rem,4vw,3rem) var(--serif); margin:0 0 10px; }
+    .section-heading p { color:#cbd9d1; margin:0; }
+    .details-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .detail {
+      border:1px solid rgba(230,189,88,.45); border-radius:18px; padding:25px 20px;
+      background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015));
+      text-align:center; min-height:170px;
+    }
+    .detail .icon { font-size:1.7rem; margin-bottom:12px; }
+    .detail h3 { margin:0 0 9px; color:var(--gold); font:1.25rem var(--serif); }
+    .detail p { margin:0; line-height:1.65; color:#edf2ee; }
+    .countdown {
+      display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin:28px auto 0;
+    }
+    .count-box {
+      width:94px; padding:15px 8px; border:1px solid rgba(230,189,88,.5);
+      border-radius:14px; background:rgba(0,0,0,.12);
+    }
+    .count-box strong { display:block; color:var(--gold-light); font:2rem var(--serif); }
+    .count-box span { color:#cbd9d1; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; }
+    .venue-card {
+      max-width:800px; margin:auto; padding:30px; text-align:center;
+      border:1px solid rgba(230,189,88,.55); border-radius:22px;
+      background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+    }
+    .venue-card h3 { color:var(--gold-light); font:2rem var(--serif); margin:0 0 8px; }
+    .venue-card p { line-height:1.7; color:#e2ebe5; }
+    .invites { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start; }
+    .invite {
+      padding:12px; border:1px solid rgba(230,189,88,.48); border-radius:18px;
+      background:rgba(255,255,255,.045);
+    }
+    .invite img { display:block; width:100%; height:auto; border-radius:10px; }
+    .invite p { text-align:center; color:#d6e1da; margin:12px 4px 4px; font-size:.9rem; }
+    .closing { text-align:center; padding:65px 0 75px; }
+    .closing h2 { color:var(--gold-light); font:italic 2rem var(--serif); }
+    .closing p { color:#d7e3dc; }
+    footer { border-top:1px solid rgba(230,189,88,.3); padding:22px 0; text-align:center; color:#aebfb5; font-size:.8rem; }
+    @media (max-width:760px) {
+      .topbar { align-items:flex-start; flex-direction:column; }
+      .hero { padding:58px 0 45px; }
+      .details-grid { grid-template-columns:1fr; }
+      .detail { min-height:0; }
+      .invites { grid-template-columns:1fr; max-width:520px; margin:auto; }
+      .venue-card { padding:24px 18px; }
+      .nav { gap:14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-shell topbar">
+    <div class="brand">THE VERMA & MAURYA FAMILIES</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#celebration">Celebration</a>
+      <a href="#venue">Venue</a>
+      <a href="#invitation">Invitation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-shell hero" id="celebration">
+      <div class="eyebrow">A celebration of love & togetherness</div>
+      <h1>Dr. Pragya <span class="amp">&</span><br>Dr. Himanshu</h1>
+      <div class="subtitle">Engagement Ceremony</div>
+      <div class="ornament" aria-hidden="true">✧ ───── ❖ ───── ✧</div>
+      <p class="intro">
+        With the blessings of our elders and the love of our family and friends,
+        we joyfully invite you to celebrate this special beginning with us.
+        Your gracious presence will make the occasion even more memorable.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="https://maps.app.goo.gl/VN2WYbvgSdF3mfk69" target="_blank" rel="noopener">⌖ View venue on Google Maps</a>
+        <a class="button secondary" href="#invitation">View invitation cards</a>
+      </div>
+      <div class="countdown" aria-label="Countdown to engagement ceremony">
+        <div class="count-box"><strong id="days">--</strong><span>Days</span></div>
+        <div class="count-box"><strong id="hours">--</strong><span>Hours</span></div>
+        <div class="count-box"><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div class="count-box"><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="page-shell section">
+      <div class="section-heading">
+        <h2>Save the Date</h2>
+        <p>We look forward to celebrating with you.</p>
+      </div>
+      <div class="details-grid">
+        <article class="detail">
+          <div class="icon" aria-hidden="true">▦</div>
+          <h3>Date</h3>
+          <p>Wednesday<br><strong>27 January 2027</strong></p>
+        </article>
+        <article class="detail">
+          <div class="icon" aria-hidden="true">◷</div>
+          <h3>Time</h3>
+          <p><strong>10:00 AM – 3:00 PM</strong><br>Indian Standard Time</p>
+        </article>
+        <article class="detail">
+          <div class="icon" aria-hidden="true">♧</div>
+          <h3>Occasion</h3>
+          <p>Engagement Ceremony<br>Dr. Pragya & Dr. Himanshu</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-shell section" id="venue">
+      <div class="section-heading">
+        <h2>Celebration Venue</h2>
+        <p>We would be delighted to welcome you.</p>
+      </div>
+      <div class="venue-card">
+        <h3>Chaudhari Guest House</h3>
+        <p>Allama Shibli Marg, Arazibag,<br>Azamgarh, Uttar Pradesh, India</p>
+        <a class="button primary" href="https://maps.app.goo.gl/VN2WYbvgSdF3mfk69" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+      </div>
+    </section>
+
+    <section class="page-shell section" id="invitation">
+      <div class="section-heading">
+        <h2>Our Invitation</h2>
+        <p>Choose a card to view it in full size.</p>
+      </div>
+      <div class="invites">
+        <a class="invite" href="assets/invitation-hindi.png" target="_blank" rel="noopener">
+          <img src="assets/invitation-hindi.png" alt="Hindi engagement invitation card">
+          <p>हिंदी निमंत्रण — बड़े आकार में देखने के लिए खोलें</p>
+        </a>
+        <a class="invite" href="assets/invitation-english.png" target="_blank" rel="noopener">
+          <img src="assets/invitation-english.png" alt="English engagement invitation card">
+          <p>English invitation — open to view full size</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="page-shell closing">
+      <div class="ornament" aria-hidden="true">✧ ───── ❖ ───── ✧</div>
+      <h2>Your presence is our greatest gift.</h2>
+      <p>With warm regards,<br><strong>The Verma & Maurya Families</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    Made with love for the engagement celebration of Dr. Pragya & Dr. Himanshu · 27 January 2027
+  </footer>
+
+  <script>
+    // Event time: 27 January 2027, 10:00 AM India Standard Time (UTC+05:30).
+    const eventDate = new Date("2027-01-27T10:00:00+05:30").getTime();
+    const fields = {
+      days: document.getElementById("days"),
+      hours: document.getElementById("hours"),
+      minutes: document.getElementById("minutes"),
+      seconds: document.getElementById("seconds")
+    };
+
+    function updateCountdown() {
+      const remaining = eventDate - Date.now();
+      if (remaining <= 0) {
+        Object.values(fields).forEach(el => el.textContent = "0");
+        document.querySelector(".countdown").setAttribute("aria-label", "The engagement day has arrived");
+        return;
+      }
+      fields.days.textContent = Math.floor(remaining / 86400000);
+      fields.hours.textContent = Math.floor((remaining % 86400000) / 3600000);
+      fields.minutes.textContent = Math.floor((remaining % 3600000) / 60000);
+      fields.seconds.textContent = Math.floor((remaining % 60000) / 1000);
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
